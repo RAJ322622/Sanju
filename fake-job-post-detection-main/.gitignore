@@ -1,0 +1,8 @@
+users.json
+__pycache__/
+*.pyc
+venv/
+.env
+models/*.pkl
+data/
+logs/
