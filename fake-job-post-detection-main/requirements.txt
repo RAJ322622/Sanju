@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+xgboost
+torch
+transformers
+shap
+nltk
+PyYAML
+matplotlib
+seaborn
